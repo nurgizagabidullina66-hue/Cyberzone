@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КиберЗона — ПК-клуб в Уфе</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                Кибер<span>Зона</span>
+                <small>ПК-клуб</small>
+            </div>
+
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="active">Главная</a>
+                <a href="pcs.html">Наши ПК</a>
+                <a href="booking.html">Бронирование</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== ГЛАВНАЯ ===== -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="tag">Игровой клуб в Уфе</div>
+            <h1>Кибер<span>Зона</span></h1>
+            <p>Мощные ПК, быстрый интернет и уютная атмосфера для игры и работы. 24/7.</p>
+            <div class="btns">
+                <a href="booking.html" class="btn">Забронировать ПК</a>
+                <a href="pcs.html" class="btn btn-outline">Смотреть ПК</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="num"><span>12</span></div>
+                    <div class="label">Компьютеров</div>
+                </div>
+                <div class="stat">
+                    <div class="num"><span>RTX</span> 4090</div>
+                    <div class="label">Макс. видеокарта</div>
+                </div>
+                <div class="stat">
+                    <div class="num"><span>24</span>/7</div>
+                    <div class="label">Режим работы</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КРАТКО — ПК ===== -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Наши <span>ПК</span></h2>
+            <p class="section-sub">Три конфигурации на любой вкус и бюджет</p>
+
+            <div class="pc-grid">
+                <div class="pc-tile">
+                    <div class="badge">Популярный</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Стандарт</div>
+                            <div class="price">350 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>i5-12400F</strong></span>
+                            <span><strong>RTX 3060</strong></span>
+                            <span><strong>16 ГБ</strong></span>
+                            <span>27" 144 Гц</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-outline">Забронировать</a>
+                </div>
+
+                <div class="pc-tile">
+                    <div class="badge">Топ</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Про</div>
+                            <div class="price">550 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>i7-13700K</strong></span>
+                            <span><strong>RTX 4080</strong></span>
+                            <span><strong>32 ГБ</strong></span>
+                            <span>27" 240 Гц</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small">Забронировать</a>
+                </div>
+
+                <div class="pc-tile premium">
+                    <div class="badge">VIP</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Премиум</div>
+                            <div class="price">850 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>i9-14900K</strong></span>
+                            <span><strong>RTX 4090</strong></span>
+                            <span><strong>64 ГБ</strong></span>
+                            <span>32" 4K 144 Гц</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-purple">Забронировать</a>
+                </div>
+
+                <div class="pc-tile" style="background: rgba(108, 62, 184, 0.04); border-color: var(--purple);">
+                    <div class="badge" style="background: var(--purple);">Новинка</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Кибер-зона</div>
+                            <div class="price">650 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>i7-14700K</strong></span>
+                            <span><strong>RTX 4070 Ti</strong></span>
+                            <span><strong>32 ГБ</strong></span>
+                            <span>27" 240 Гц</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-purple">Забронировать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer>
+        <div class="container">
+            <span>КиберЗона</span>
+            <span class="sep">·</span>
+            Уфа, ул. Гафури, 15/1
+            <span class="sep">·</span>
+            +7 (999) 777-33-22
+        </div>
+    </footer>
+
+    <!-- ===== КНОПКА ВВЕРХ ===== -->
+    <button id="backToTop" title="Наверх">↑</button>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navMenu');
+
+        burger.addEventListener('click', function() {
+            nav.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                nav.classList.remove('open');
+            });
+        });
+
+        const backBtn = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 350) {
+                backBtn.style.display = 'flex';
+            } else {
+                backBtn.style.display = 'none';
+            }
+        });
+
+        backBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

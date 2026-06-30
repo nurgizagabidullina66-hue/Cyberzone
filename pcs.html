@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Наши ПК — КиберЗона</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                Кибер<span>Зона</span>
+                <small>ПК-клуб</small>
+            </div>
+
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Главная</a>
+                <a href="pcs.html" class="active">Наши ПК</a>
+                <a href="booking.html">Бронирование</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">Все <span>конфигурации</span></h2>
+            <p class="section-sub">Подробные характеристики и цены</p>
+
+            <div class="pc-grid">
+                <div class="pc-tile">
+                    <div class="badge">Эконом</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Стандарт</div>
+                            <div class="price">350 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>Процессор:</strong> Intel Core i5-12400F</span>
+                            <span><strong>Видеокарта:</strong> RTX 3060</span>
+                            <span><strong>ОЗУ:</strong> 16 ГБ DDR4</span>
+                            <span><strong>Монитор:</strong> 27" 144 Гц</span>
+                            <span><strong>Периферия:</strong> Клавиатура + мышь</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-outline">Забронировать</a>
+                </div>
+
+                <div class="pc-tile">
+                    <div class="badge">Популярный</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Про</div>
+                            <div class="price">550 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>Процессор:</strong> Intel Core i7-13700K</span>
+                            <span><strong>Видеокарта:</strong> RTX 4080</span>
+                            <span><strong>ОЗУ:</strong> 32 ГБ DDR5</span>
+                            <span><strong>Монитор:</strong> 27" 240 Гц</span>
+                            <span><strong>Периферия:</strong> Механическая клавиатура</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small">Забронировать</a>
+                </div>
+
+                <div class="pc-tile premium">
+                    <div class="badge">VIP</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Премиум</div>
+                            <div class="price">850 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>Процессор:</strong> Intel Core i9-14900K</span>
+                            <span><strong>Видеокарта:</strong> RTX 4090</span>
+                            <span><strong>ОЗУ:</strong> 64 ГБ DDR5</span>
+                            <span><strong>Монитор:</strong> 32" 4K 144 Гц</span>
+                            <span><strong>Периферия:</strong> VIP-зона + стрим-сетап</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-purple">Забронировать</a>
+                </div>
+
+                <div class="pc-tile" style="background: rgba(108, 62, 184, 0.04); border-color: var(--purple);">
+                    <div class="badge" style="background: var(--purple);">Новинка</div>
+                    <div>
+                        <div class="tile-top">
+                            <div class="name">Кибер-зона</div>
+                            <div class="price">650 <small>₽/ч</small></div>
+                        </div>
+                        <div class="specs">
+                            <span><strong>Процессор:</strong> Intel Core i7-14700K</span>
+                            <span><strong>Видеокарта:</strong> RTX 4070 Ti</span>
+                            <span><strong>ОЗУ:</strong> 32 ГБ DDR5</span>
+                            <span><strong>Монитор:</strong> 27" 240 Гц</span>
+                            <span><strong>Периферия:</strong> Игровая клавиатура + мышь</span>
+                        </div>
+                    </div>
+                    <a href="booking.html" class="btn btn-small btn-purple">Забронировать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <span>КиберЗона</span>
+            <span class="sep">·</span>
+            Уфа, ул. Гафури, 15/1
+            <span class="sep">·</span>
+            +7 (999) 777-33-22
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Наверх">↑</button>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navMenu');
+
+        burger.addEventListener('click', function() {
+            nav.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                nav.classList.remove('open');
+            });
+        });
+
+        const backBtn = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 350) {
+                backBtn.style.display = 'flex';
+            } else {
+                backBtn.style.display = 'none';
+            }
+        });
+
+        backBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
